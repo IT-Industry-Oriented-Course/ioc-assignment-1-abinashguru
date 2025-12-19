@@ -1,0 +1,4 @@
+id,name,dob,insurance_id,insurance_status
+P001,Amit Sharma,1987-03-22,INS-54321,Active
+P002,Priya Patel,1992-11-08,INS-98765,Inactive
+P003,Vikram Singh,1975-07-14,INS-11223,Active
